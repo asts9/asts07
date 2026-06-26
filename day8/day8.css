@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+
+}
+
+:root {
+    --bg-button-color: rgb(180, 221, 66);
+    --bg-color: rgb(19, 19, 19);
+    --primary-color: #f4f4f4;
+    --delete-color: rgb(255, 80, 80);
+    /* padding  var */
+    --nav-padding: 15px 30px;
+    --section-padding: 15px 30px;
+    --padding-s: 5px;
+    --padding-m: 10px;
+    --padding-l: 20px;
+    --padding-xl: 25px;
+    --padding-xxl: :30px;
+
+    /* border radious variable */
+    --border-radius-s:10px;
+    --border-radius-m:15px;
+    --border-radius-l:20px;
+    --border-radius-xl:25px;
+    --border-radius-xxl:30px;
+
+    /* margine */
+    --margin-s:5px;
+    --margin-m:10px;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--primary-color);
+
+}
+
+
+main {
+    margin-right: var(--margin-m);
+    margin-left: var(--margin-m);
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+}
+nav {
+    padding: var(--nav-padding);
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+}
+
+nav button {
+    
+    cursor: pointer;
+    padding: var(--padding-m) ;
+    border-radius: var(--border-radius-m);
+    border: none;
+    outline: none;
+    background-color: var(--bg-button-color);
+}
+
+nav button:hover{
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    transition: all 0.3s ease-in-out;
+   transform: scale(1.3);
+}
+section{
+    padding: var (--section-padding);
+    display: flex;
+    justify-content:space-between ;
+    flex-grow: 1;
+}
+
+section .task-column{
+    background-color: var(--bg-button-color);
+    width: 32%;
+    border-radius: var(--border-radius-xl); 
+    padding: var(--padding-xl);
+}
+
+section .task-column .heading{
+    width: 100% ;
+    text-align: center;
+    display: flex;
+    justify-content:space-between;
+}
+section .task-column .task{
+    /* margin-bottom: var(--margin-l); */
+    padding: var(--padding-m);
+    border-radius: var(--border-radius-xl);
+    background-color: var(--bg-color);
+    font-size: 1.55rem;
+    font-weight: 600px;
+    flex-direction: column;
+    display: flex;
+    gap: var(--padding-m);
+}  
+
+section .task-column .task .task-btn{
+   
+    /* align-self: flex-end; */
+    padding: var(--padding-s) var(--padding-m);
+    border-radius: var(--border-radius-m);
+    border: none;
+    outline: none;
+    background-color: var(--delete-color);
+    cursor: pointer;
+}
+ 

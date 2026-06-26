@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto S.N. Table</title>
+    <style>
+        /* 1. Initialize the counter on the table body */
+        tbody {
+            counter-reset: serial-number;
+        }
+
+        /* 2. Increment the counter for every row in the body */
+        tbody tr {
+            counter-increment: serial-number;
+        }
+
+        /* 3. Display the counter in the first cell of each row */
+        tbody td:first-child::before {
+            content: counter(serial-number);
+        }
+    </style>
+</head>
+
+<body>
+
+    <table border="1" cellpadding="30" cellspacing="10">
+        <thead>
+            <tr>
+                <th>S.N.</th>
+                <th>Item Name</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td></td>
+                <td>Apple</td>
+                <td>$25</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>Banana</td>
+                <td>$15</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>Orange</td>
+                <td>$10</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>baigan</td>
+                <td>$10</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+
+</html>

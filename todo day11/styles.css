@@ -1,0 +1,32 @@
+*{
+    font-family: Arial, sans-serif;
+    margin: 2px;
+    /* padding: 10px; */
+    box-sizing: border-box;
+    align-self: center;
+    /* display: flex; */
+
+}
+
+
+body {
+    background-color: #f4f4f4;
+    /* margin: 30px; */
+    /* padding: 30px; */
+    border-radius: 50px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.delete-btn {
+    border-radius: 50%; /* Makes it circular */
+    color: red;         /* Changes the text/icon color to red */
+    cursor: pointer;    /* Makes the mouse look like a hand */
+    border: 1px solid red; /* Adds a border so you can see the "box" */
+    /* width: 20px;        */
+    /* height: 30px; */
+    /* left: 100px; */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}

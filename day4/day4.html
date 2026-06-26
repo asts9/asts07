@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="day4.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form>
+        <!-- full Name: -->
+        <label for="name">full Name:</label>
+        <input type="text" id="name" />
+        <!-- email -->
+         <label for="email">correct email:</label>
+        <input type="email" id="email" />
+        <!-- job position: -->
+         <label for="position">job position:</label>
+        <select name="position" id="position">
+         <option value="" >select a position</option>
+         <option value="developer" >developer</option>
+         <option value="designer" >designer</option>
+         <option value="jn" >jn. dev</option>
+         <option value="intern" >intern</option>
+        </select>
+
+        <!-- availability -->
+<fieldset class="radio-group"> 
+<legend>availability</legend>
+<input type="radio" id="fulltime" name="availability" value="full-time"/>    
+<label for="fulltime">Full-time</label>
+
+<input type="radio" id="parttime" name="availability" value="part-time"/>
+<label for="parttime">Part-time</label>
+</fieldset>
+<!-- message -->
+ <label for="message">message:</label>
+ <textarea name="message" id="message"></textarea>
+ <!-- submitthere -->
+  <button type="submit">submitt here</button>
+      </form>
+    </div>
+  </body>
+</html>
