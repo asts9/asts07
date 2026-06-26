@@ -1,0 +1,79 @@
+.background {
+  /* 1. Add the background image */
+  background-image: url('close-up-denim-texture-detail.jpg');
+  
+  /* 2. Keep it from moving */
+  background-attachment: fixed;
+  
+  /* 3. Make sure it covers the whole area */
+  background-size: cover;
+  background-position: center;
+  
+  /* 4. Set a height so we can see it */
+  height: 100%; /* Takes up full screen height */
+    
+  /* 5. Center the top image perfectly */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.banner{
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden   ;
+    position: relative;
+}
+.banner .slider{
+    width: 150px;
+    height: 100px;
+    top: 10%;
+    left: calc(50% - 100px);
+    transform-style: preserve-3d;
+    transform: perspective(1000px);
+    position: absolute;
+    animation: autorun   20s linear infinite;
+    z-index: 2;
+
+}
+
+@keyframes autorun {
+    from{transform: perspective(1100px)  rotateX(-16deg) rotateY(0deg)}
+      to{transform: perspective(1100px)  rotateX(-16deg)  rotateY(360deg)}
+}
+.banner .slider .item{
+    
+    position: absolute;
+   inset: 0 0 0 0;
+    transform:
+     rotateY(calc( (360deg / var(--quantity)) * (var(--position) - 1)  )    )
+     translateZ(250px);
+}
+.banner .slider .item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.content{
+    
+    padding-bottom: 100px;
+    bottom: 0;
+    position: absolute;
+    /* top: 50%; */
+    left: 50%;
+    transform: translateX(-50%);
+    /* text-align: center; */
+    width: min(1400px, 100vw);
+    height: max-content;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    color: #fff;
+    z-index: 1;
+}

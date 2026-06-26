@@ -1,0 +1,50 @@
+/* 
+.scan{
+    color: rgb(165, 13, 13);
+}
+
+.saktiman{
+    font-size: 10vmin;
+    background-color: aquamarine;
+}
+.name:visited{
+background-size: 10cm;
+}
+.name{
+    background-color: rgb(180, 214, 233);
+    transform: skewX(20deg);
+    
+}
+.name:hover{
+    background-color: rgb(255, 0, 0);
+}
+.name:visited{
+    background-color: rgb(0, 255, 0);
+}
+.name:active{
+    background-color: rgb(0, 0, 255);
+}
+.name:active {
+  color: crimson;
+}
+.name:link {
+  color: magenta;
+}
+:root {
+  --main-font: 'Arial, sans-serif';
+  --primary-color: blue; 
+  --secondary-color: green; 
+} */
+:is(button, a.button, input[type='submit'], input[type='reset']) {
+  background-color: darkblue;
+  color: white;
+  border: 1px solid darkblue;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: inline-block;
+  margin: 5px;
+  font-size: 16px;
+  text-align: center;
+}
