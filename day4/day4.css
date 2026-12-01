@@ -1,0 +1,59 @@
+.container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: yellow 
+}
+
+/* Input, Select, and Textarea Basic Styles */
+input, select, textarea {
+  display: block;
+  width: 90%;
+  margin-bottom: 18px;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 16px;
+  font-size: 1em;
+  transition: border-color 0.2s;
+}
+
+/* Style for first input element (Full Name) */
+input:first-of-type {
+  border-radius: 16px;
+  background-color: #e3f2fd;
+}
+
+/* Focus pseudo-class */
+input:focus, textarea:focus {
+  border-color: #2264f2;
+  outline: none;
+}
+
+/* Valid and Invalid pseudo-classes */
+input:valid, select:valid, textarea:valid {
+  border-color: green;
+}
+input:invalid, select:invalid, textarea:invalid {
+  border-color: red;
+}
+
+/* Hover for submit button */
+button[type="submit"]:hover {
+  background-color: brown;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Radio group styles */
+.radio-group input[type="radio"]:checked {
+ 
+  background-color: red;
+
+}
+
+/* Change associated label color on checked */
+.radio-group input[type="radio"]:checked + label {
+  color: #2264f2;
+  font-weight: bold;
+}
+/* gradient */

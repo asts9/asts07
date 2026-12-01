@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.background-container {
+  /* 1. Add the background image */
+  background-image: url('close-up-denim-texture-detail.jpg');
+  
+  /* 2. Keep it from moving */
+  background-attachment: fixed;
+  
+  /* 3. Make sure it covers the whole area */
+  background-size: cover;
+  background-position: center;
+  
+  /* 4. Set a height so we can see it */
+  height: 100%; /* Takes up full screen height */
+    
+  /* 5. Center the top image perfectly */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.top-image {
+  width: 200px; /* Adjust size of the top image */
+  z-index: 10;   /* Ensures it stays on top layer */
+}
